@@ -1,4 +1,3 @@
-# Ignore downloaded .whl package files (large binaries)
-packages/*.whl
+# Package archives
 packages/*.tar.gz
 packages/*.zip
